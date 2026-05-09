@@ -15,19 +15,7 @@ NUM         {DIGITO}+(\.{DIGITO}+)?([Ee][+-]?{DIGITO}+)?
 "{"[^}]*"}"          { /* ignora comentarios */ }
 
     /* Palavras-Chave (Negrito na sua gramática) */
-"program"           { printf("PALAVRA-CHAVE: %s\n", yytext); }
-"var"               { printf("PALAVRA-CHAVE: %s\n", yytext); }
-"procedure"         { printf("PALAVRA-CHAVE: %s\n", yytext); }
-"begin"             { printf("PALAVRA-CHAVE: %s\n", yytext); }
-"end"               { printf("PALAVRA-CHAVE: %s\n", yytext); }
-"if"                { printf("PALAVRA-CHAVE: %s\n", yytext); }
-"then"              { printf("PALAVRA-CHAVE: %s\n", yytext); }
-"else"              { printf("PALAVRA-CHAVE: %s\n", yytext); }
-"while"             { printf("PALAVRA-CHAVE: %s\n", yytext); }
-"do"                { printf("PALAVRA-CHAVE: %s\n", yytext); }
-"integer"           { printf("PALAVRA-CHAVE: %s\n", yytext); }
-"real"              { printf("PALAVRA-CHAVE: %s\n", yytext); }
-"not"               { printf("PALAVRA-CHAVE: %s\n", yytext); }
+"program"|"var"|"procedure"|"begin"|"end"|"if"|"then"|"else"|"while"|"do"|"integer"|"real"|"not"          { printf("PALAVRA-CHAVE: %s\n", yytext); }
 
     /* Operadores Atribuicao */
 ":="                { printf("ASSIGNOP: %s\n", yytext); }
